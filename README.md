@@ -328,9 +328,15 @@ Have another question? Open an [issue](../../issues) in this repository (do not 
 
 ## Licence and acknowledgement
 
-The code and documentation in this repository are released under the [GNU Affero General Public License v3.0](LICENSE). Terms of use for the GLEAM data package are given in the FAO GLEAM Dashboard Challenge repository *(TBC)*.
+The data provided through the GLEAM Dashboard are licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) Licence](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
-When using GLEAM data, please acknowledge: *“Data from FAO’s Global Livestock Environmental Assessment Model (GLEAM).”*
+By accessing and using the GLEAM Dashboard data, you agree to comply with the terms of this licence and the [FAO Statistical Database Terms of Use](https://www.fao.org/contact-us/terms/db-terms-of-use/en/).
+
+Please kindly include a short source acknowledgement in your dashboard demo (e.g. in the footer or About page):
+
+> FAO. 2022. *GLEAM 3 Dashboard*. In: Shiny Apps. Cited [date accessed]. https://foodandagricultureorganization.shinyapps.io/GLEAMV3_Public/
+
+> Source: FAO, GLEAM 3 Dashboard.
 
 ---
 
