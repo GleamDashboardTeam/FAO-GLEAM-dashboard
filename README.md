@@ -90,7 +90,6 @@ The challenge runs in two rounds:
 - 🤝 Collaboration opportunity with the GLEAM team
 - 📊 Professional training in livestock data and analysis
 - 🌍 Exposure to the global GLEAM network and international experts
-- ✈️ An invitation to receive the award at the **Global Conference on Sustainable Livestock Transformation 2027** in Rome, Italy
 
 All 5 finalists receive written jury feedback and GLEAM mentorship during Round 2.
 
