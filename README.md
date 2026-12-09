@@ -2,7 +2,7 @@
 
 **Two footprints. One view. Your vision.**
 
-An open call from the [Food and Agriculture Organization of the United Nations (FAO)](https://www.fao.org) and its [Global Livestock Environmental Assessment Model (GLEAM)](https://www.fao.org/gleam/en/) team for student teams to design **one GLEAM dashboard** that brings livestock greenhouse gas emissions and water use together.
+An open call from the [Global Livestock Environmental Assessment Model (GLEAM)](https://www.fao.org/gleam/en/) team for student teams to design **one GLEAM dashboard** that brings livestock greenhouse gas emissions and water use together.
 
 Taking part is a two-step process:
 
