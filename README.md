@@ -4,11 +4,15 @@
 
 An open call from the [Food and Agriculture Organization of the United Nations (FAO)](https://www.fao.org) and its [Global Livestock Environmental Assessment Model (GLEAM)](https://www.fao.org/gleam/en/) team for student teams to design **one GLEAM dashboard** that brings livestock greenhouse gas emissions and water use together.
 
-> 📅 **Round 1 deadline: 15 March 2027, 23:59 Rome time (CET)**
->
-> 📝 **Apply:** [online application form](https://forms.cloud.microsoft/e/wq0Mey9Mky)
->
-> ✉️ **Questions:** [info-gleam@fao.org](mailto:info-gleam@fao.org)
+📅 **Round 1 deadline:** 15 March 2027, 23:59 Rome time (CET)
+
+📝 **Register first (mandatory):** [Team registration form](https://forms.cloud.microsoft/e/wq0Mey9Mky)
+
+📤 **Submit your application:** [Round 1 submission form](https://forms.cloud.microsoft/e/qFq7N1stZM)
+
+⚠️ **Important:** Registration is mandatory. Access to the GLEAM dashboard data and files will be granted only to successfully registered teams.
+
+✉️ **Questions:** [info-gleam@fao.org](mailto:info-gleam@fao.org)
 
 ---
 
